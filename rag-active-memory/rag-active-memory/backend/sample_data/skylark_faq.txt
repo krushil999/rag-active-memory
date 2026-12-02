@@ -1,0 +1,16 @@
+Skylark Labs FAQ (fictional)
+
+Q: How do I report a broken station?
+A: Open a ticket in the Station Health board with the station ID and a photo of the device.
+
+Q: What does error NIM-409 mean?
+A: The station tried to upload readings older than the backfill window. Those readings were discarded.
+
+Q: Can I use Nimbus forecasts commercially?
+A: Yes, under the CC BY 4.0 licence, as long as you credit Skylark Labs.
+
+Q: What is the coding style guide?
+A: Python code follows PEP 8 with a maximum line length of 100. Commit messages use the Conventional Commits format.
+
+Q: Who approves production deployments?
+A: The on-call engineer approves every production deployment.
